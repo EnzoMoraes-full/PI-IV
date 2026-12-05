@@ -1,3 +1,16 @@
-# PI-IV
-NOSSO OBJETIVO:
-Construir um modelo de aprendizado de máquina para classificar o risco de um paciente, com base em suas características demográficas, comorbidades e sinais clínicos iniciais, a fim de auxiliar na triagem e priorização de casos no sistema de saúde.
+# PI-IV: classificação de risco em casos de chikungunya
+
+Projeto Integrador de Ciência de Dados. O objetivo acadêmico foi explorar um modelo para classificar risco a partir de variáveis demográficas, comorbidades e sinais iniciais.
+
+## O que o notebook cobre
+
+- Exploração e preparação dos dados com pandas.
+- Separação de dados para treino e teste e uso de regressão logística com scikit-learn.
+- Avaliação das previsões, incluindo matriz de confusão.
+
+## Arquivos
+
+- [codigo_PI.ipynb](codigo_PI.ipynb): notebook com as etapas de análise e modelagem.
+- [dic_dados_chikungunya.pdf](dic_dados_chikungunya.pdf): dicionário das variáveis da base.
+
+Este é um exercício acadêmico. Não há validação para uso clínico, e o modelo não deve ser usado para tomar decisões sobre pacientes.
